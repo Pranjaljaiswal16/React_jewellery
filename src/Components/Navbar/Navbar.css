@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps&family=Ubuntu:ital,wght@0,400;1,400;1,500&display=swap");
+
+/* .container-fluid{
+  overflow: hidden;
+} */
+
+.rectangle {
+  position: relative;
+  right: 450px;
+  margin-top: 30px;
+}
+
+.list {
+  position: relative;
+  left: 180px;
+  margin-top: 15px;
+}
+
+.font {
+  font-family: "Elsie Swash Caps", serif;
+  color: #fcf1b7;
+  width: 819px;
+  font-size: 88px;
+}
+
+.welcome {
+  color: #fff;
+
+  font-family: Elsie Swash Caps;
+  font-size: 35px;
+  /* font-style: normal; */
+  font-weight: 900;
+  /* line-height: normal; */
+}
+
+.container {
+  border: 2px solid black;
+  height: 620px;
+  width: 680px;
+}
+
+.offers {
+  color: #000;
+  font-family: Elsie Swash Caps;
+  font-size: 50px;
+
+  font-weight: 600;
+  line-height: normal;
+}
+
+.off {
+  color: rgba(0, 0, 0, 0.4);
+  font-family: Elsie Swash Caps;
+  font-size: 65px;
+
+  font-weight: 600;
+}
+.text {
+  color: rgba(0, 0, 0, 0.47);
+  font-family: Poppins;
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.left {
+  height: inherit;
+  width: auto;
+  position: absolute;
+  left: 150px;
+}
+
+.card1 {
+  height: 400px;
+  width: 420px;
+
+  color: #000;
+  font-family: Elsie Swash Caps;
+  font-size: 50px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.card2 {
+  height: 90%;
+  position: relative;
+  left: 78px;
+}
+
+.card3 {
+  height: 90%;
+}
+
+.card4 {
+  height: 90%;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card5 {
+  background-color: black;
+}
+
+.diamond {
+  width: 48vw;
+}
+.ring {
+  width: 235px;
+  height: 330px;
+}
+
+.gift {
+  color: #fff;
+
+  text-align: center;
+  font-family: Elsie Swash Caps;
+  font-size: 50px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 150px;
+}
+
+@media screen and (max-width: 991px) {
+  .rectangle {
+    display: none;
+  }
+}
